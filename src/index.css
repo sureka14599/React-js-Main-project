@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+.light-theme {
+  background: white;
+  color: black;
+}
+
+.dark-theme {
+  background: black;
+  color: white;
+}
+
+.light-theme .blog-container,
+.light-theme .todo-container,
+.light-theme .product-container,
+.light-theme .user-container,
+.light-theme .weather-container {
+  background: #ffffff;
+}
+
+.dark-theme .blog-container,
+.dark-theme .todo-container,
+.dark-theme .product-container,
+.dark-theme .user-container,
+.dark-theme .weather-container {
+  background: black;
+}
+
+.dark-theme input,
+.dark-theme textarea,
+.dark-theme select {
+  background: black;
+  color: white;
+  border: 1px solid #334155;
+}
+
+.btn-primary {
+  background: green;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.dark-theme .btn-primary {
+  background: green;
+}
+
+.btn-delete {
+  background: #ef4444;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+}

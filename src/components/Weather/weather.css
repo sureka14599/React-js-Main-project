@@ -1,0 +1,50 @@
+.weather-container {
+  background: #1e293b;
+  color: brown;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.weather-search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.weather-input {
+  padding: 8px;
+  flex: 1;
+}
+
+.btn-primary {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.weather-loading {
+  margin-top: 10px;
+}
+
+.weather-info {
+  text-align: center;
+}
+
+.weather-temp {
+  font-size: 4rem;
+  margin: 20px 0;
+}
+
+.error-text {
+  color: #ff6b6b;
+}
+
+.unit-toggle {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
